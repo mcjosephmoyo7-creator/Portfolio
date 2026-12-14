@@ -20,7 +20,11 @@ const RecentProjects = () => {
             key={item.id}
           >
             <PinContainer
-              title=" Visit live site "
+              title={
+                "linkType" in item && item.linkType === "repository"
+                  ? "View GitHub repo"
+                  : "Visit live site"
+              }
               href={item.link}
               containerClassName="py-2"
             >
@@ -29,15 +33,25 @@ const RecentProjects = () => {
                   className="relative w-full h-full overflow-hidden lg:rounded-3xl"
                   style={{ backgroundColor: "#13162D" }}
                 >
-                  <Image src="/bg.png" alt="bgimg" fill className="object-cover" />
+                  <Image src="/bg.png" alt="" fill className="object-cover" />
                 </div>
-                <Image
-                  src={item.img}
-                  alt="cover"
-                  width={300}
-                  height={200}
-                  className="z-10 absolute bottom-0"
-                />
+                {"imageLayout" in item && item.imageLayout === "portrait" ? (
+                  <Image
+                    src={item.img}
+                    alt={`${item.title} preview`}
+                    fill
+                    sizes="(max-width: 640px) 45vw, 160px"
+                    className="z-10 object-contain p-3 sm:p-4"
+                  />
+                ) : (
+                  <Image
+                    src={item.img}
+                    alt={`${item.title} preview`}
+                    width={300}
+                    height={200}
+                    className="z-10 absolute bottom-0 object-contain"
+                  />
+                )}
               </div>
 
               <h1 className="font-bold lg:text-2xl md:text-xl text-base line-clamp-1">
@@ -76,7 +90,12 @@ const RecentProjects = () => {
                   className="flex items-center gap-2 text-sm md:text-base text-purple font-medium hover:gap-3 transition-all"
                 >
                   <FaArrowRight className="text-purple/80" />
-                  <span>View project</span>
+                  <span>
+                    {"linkType" in item &&
+                    item.linkType === "repository"
+                      ? "View GitHub repo"
+                      : "View project"}
+                  </span>
                 </a>
               </div>
             </PinContainer>

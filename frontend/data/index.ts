@@ -90,6 +90,41 @@ export const projects = [
     iconLists: ["/re.svg", "/vite.svg", "/sc.svg", "/router.svg"],
     link: "https://todoo-web.netlify.app/",
   },
+  {
+    id: 5,
+    title: "ElectroCart",
+    des: "A full-stack electronics storefront with product categories, shopping cart, wishlist, and account features. Built with Next.js, TypeScript, and Tailwind CSS.",
+    img: "/electrocart-project.png",
+    iconLists: ["/next.svg", "/re.svg", "/ts.svg", "/tail.svg"],
+    link: "https://electro-cart-xxsh.vercel.app/",
+  },
+  {
+    id: 6,
+    title: "Finora",
+    des: "A smart expense tracker with transaction management, budgets, spending insights, and an AI finance assistant, built with Expo, React Native, and Firebase.",
+    img: "/finora-project.png",
+    imageLayout: "portrait",
+    iconLists: ["/re.svg", "/ts.svg"],
+    link: "https://finora-smart-expense-tracker-assist.vercel.app/",
+  },
+  {
+    id: 7,
+    title: "The Shrub Lodge",
+    des: "A website and owner dashboard for a family-run lodge in Victoria Falls, with editable content powered by a Next.js frontend and Supabase-backed API.",
+    img: "/shrub-lodge-project.png",
+    iconLists: ["/next.svg", "/re.svg", "/ts.svg", "/tail.svg"],
+    link: "https://the-shrub-lodge.vercel.app/",
+  },
+  {
+    id: 8,
+    title: "Real Estate App",
+    des: "A property discovery app with Google sign-in, searchable listings, price and feature filters, property details, and profile management, built with Expo, React Native, and Appwrite.",
+    img: "/real-estate-project.png",
+    imageLayout: "portrait",
+    iconLists: ["/re.svg", "/ts.svg"],
+    link: "https://github.com/mcjosephmoyo7-creator/react_native-restate",
+    linkType: "repository",
+  },
 ];
 
 export const workExperience = [
