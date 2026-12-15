@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "headers": [
     {
-      "source": "/cv.pdf",
+      "source": "/Mc_Joseph_Moyo_Junior_Software_Developer_CV.docx",
       "headers": [
         {
           "key": "Cache-Control",
