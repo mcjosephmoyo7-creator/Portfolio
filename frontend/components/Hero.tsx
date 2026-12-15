@@ -68,12 +68,9 @@ const Hero = () => {
                 position="right"
               />
             </a>
-            <a
-              href="/Mc_Joseph_Moyo_Junior_Software_Developer_CV.docx?v=20261215"
-              download
-            >
+            <a href="/cv.pdf?v=20261215" target="_blank" rel="noreferrer">
               <MagicButton
-                title="Download CV"
+                title="View CV"
                 icon={<FaLocationArrow />}
                 position="right"
               />
